@@ -1,0 +1,73 @@
+Format - !e {uid}{emote id}
+example - !e 521475527 909051014
+                ^             ^
+           this is your     this is your 
+               uid              emote id 
+
+
+you can use 4 uids at a time 
+example !e 521475527 12345678 11111111 10000001 (emote id)
+then in the end use emote id  
+
+
+#made by winter ❄️ credit lene hai to lelo 
+
+
+                     <normal emotes>
+
+!e 2136925026 909051014 puffy ride
+!e 2136925026 909050009 (circle)
+!e 2136925026 909051013 petals
+!e 2136925026 909051012 bow
+!e 2136925026 909051010 moterbike
+!e 2136925026 909051004 shower
+!e 2136925026 909051002 dream
+!e 2136925026 909051001 angelic
+!e 2136925026 909049003 (owl)
+!e 2136925026 909050008 thor
+!e 2136925026 909049001(bigdill)
+!e 2136925026 909041013 (cs gm)
+!e 2136925026 909050014 (map read)
+!e 521475527 909050015 (tomato)
+!e 2136925026 909049012 (flying guns)
+!e 2136925026 909000034 (pirate flag)
+!e 2136925026 909040004 (fish)
+!e 521475527 909000012 (push up)
+
+
+!e 521475527 909000014 (THRONE)
+!e 521475527 909000010 (rose)
+
+!e 521475527 909038004 (valentine heart)
+!e 521475527 909034001 (rampage book)
+!e 521475527 909049017 (guild flag)
+
+!e 2136925026 909040004 (fish)
+
+!e 521475527 909041003 (inosuke)!e 
+!e 521475527 909041012 (br grandmaster) 
+
+                
+               <Evo Emotes From Here>
+
+!e 2136925026 909049010 (evo p90)
+!e 2136925026 909051003 (evo m60) new
+!e 2136925026 909033002 (evo mp5)
+!e 2136925026  909041005 (evo groza)
+!e 2136925026 909038010 (thompson evo)
+!e 2136925026 909039011(evo M10 red)
+!e 2136925026 909040010 (evo mp40 blue)
+!e 2136925026 909000081(evo m10 green)
+!e 2136925026 909000085 (evo xm8)
+!e 2136925026 909000063 (evo ak)
+!e 2136925026 909000075 (evo mp40)
+!e 2136925026 909033001 (evo m4A1)
+!e 2136925026 909000090 (evo famas)
+!e 2136925026 909000068 (evo scar)
+!e 2136925026 909000098 (evo ump)
+!e 2136925026 909035007 (evo m18)
+!e 2136925026 909037011 (evo fist)
+!e 2136925026 909038012 (evo g18)
+!e 2136925026 909035012 (evo AN94)
+!e 2136925026 909042008 (evo Woodpecker)
+
